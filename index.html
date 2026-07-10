@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DE Soluciones | Tecnología, Herramientas y Ofertas</title>
+<meta name="description" content="Tienda de tecnología con súper precios, pago contra entrega y envío rápido a todo el país.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- Announcement Marquee -->
+<div class="announce-bar">
+  <div class="announce-track">
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky-top">
+  <div class="header-main">
+    <div class="container d-flex align-items-center gap-3 py-3">
+
+      <button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Abrir menú">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <a class="logo-link" href="#">
+        <svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-label="DE Soluciones logo">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+          <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+          <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+        </svg>
+        <span class="logo-text">DE<span class="logo-accent">SOLUCIONES</span></span>
+      </a>
+
+      <button class="cat-toggle d-none d-lg-flex" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+        <i class="bi bi-grid-fill"></i> Categorías
+      </button>
+
+      <form class="search-form flex-grow-1" role="search">
+        <input type="search" class="form-control" placeholder="Buscar orilladoras, audífonos, herramientas...">
+        <button type="submit"><i class="bi bi-search"></i></button>
+      </form>
+
+      <div class="header-actions d-none d-md-flex">
+        <a href="#" class="header-action-item">
+          <i class="bi bi-person"></i>
+          <span>Cuenta</span>
+        </a>
+        <a href="#" class="header-action-item">
+          <i class="bi bi-heart"></i>
+          <span>Favoritos</span>
+          <span class="mini-badge">2</span>
+        </a>
+        <a href="#" class="header-action-item cart-action">
+          <i class="bi bi-cart3"></i>
+          <span>Carrito</span>
+          <span class="mini-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category nav strip -->
+  <nav class="cat-strip d-none d-lg-block">
+    <div class="container d-flex align-items-center gap-4">
+      <a href="#" class="cat-strip-link active">Inicio</a>
+      <a href="#categorias" class="cat-strip-link">Categorías</a>
+      <a href="#mas-vendidos" class="cat-strip-link">Más vendidos</a>
+      <a href="#ofertas" class="cat-strip-link">Ofertas <span class="hot-dot"></span></a>
+      <a href="#especial" class="cat-strip-link">Especial del día</a>
+      <a href="#marcas" class="cat-strip-link">Marcas</a>
+      <a href="#contacto" class="cat-strip-link">Contacto</a>
+      <div class="ms-auto small-note"><i class="bi bi-headset"></i> Soporte: +00 000 0000</div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Offcanvas Menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categorías</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-cat-list">
+      <li><a href="#categorias"><i class="bi bi-cpu"></i> Tecnología</a></li>
+      <li><a href="#categorias"><i class="bi bi-tools"></i> Herramientas</a></li>
+      <li><a href="#categorias"><i class="bi bi-heart-pulse"></i> Bienestar</a></li>
+      <li><a href="#categorias"><i class="bi bi-house-gear"></i> Hogar</a></li>
+      <li><a href="#categorias"><i class="bi bi-droplet"></i> Jardín</a></li>
+      <li><a href="#ofertas"><i class="bi bi-fire"></i> Ofertas</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Sidebar categories (desktop) -->
+      <div class="col-lg-3 d-none d-lg-block">
+        <div class="sidebar-cats">
+          <div class="sidebar-cats-head">Categorías</div>
+          <ul>
+            <li><a href="#"><i class="bi bi-cpu"></i> Tecnología <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-tools"></i> Herramientas <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-heart-pulse"></i> Bienestar <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-house-gear"></i> Hogar <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-droplet"></i> Jardín <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-ear"></i> Audífonos <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-lightning-charge"></i> Eléctricos <i class="bi bi-chevron-right ms-auto"></i></a></li>
+            <li><a href="#"><i class="bi bi-three-dots"></i> Ver todo <i class="bi bi-chevron-right ms-auto"></i></a></li>
+          </ul>
+          <div class="sidebar-promo">
+            <i class="bi bi-cash-coin"></i>
+            <p>Paga al recibir tu producto. Sin adelantos, sin riesgo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero banner -->
+      <div class="col-lg-9">
+        <div class="hero-banner">
+          <div class="hero-banner-text">
+            <span class="hero-kicker">SÚPER PRECIOS · GANA MÁS POR TU DINERO</span>
+            <h1>Ofertas y Promociones<br><span>en tus artículos favoritos</span></h1>
+            <p>Tecnología, herramientas y bienestar con los mejores precios y pago contra entrega en toda la región.</p>
+            <a href="#mas-vendidos" class="btn-shop-now">Comprar ahora <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <img src="https://picsum.photos/seed/desol-hero2/560/460" alt="Producto destacado" class="hero-banner-img" width="560" height="460" loading="lazy">
+        </div>
+
+        <div class="row g-3 mt-3">
+          <div class="col-md-6">
+            <div class="promo-tile promo-tile-a">
+              <div>
+                <span class="promo-tag">HERRAMIENTAS</span>
+                <h3>Hasta 30% OFF</h3>
+                <p>En equipos eléctricos seleccionados</p>
+              </div>
+              <i class="bi bi-tools promo-icon"></i>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="promo-tile promo-tile-b">
+              <div>
+                <span class="promo-tag">BIENESTAR</span>
+                <h3>Nuevos ingresos</h3>
+                <p>Correctores de postura inteligentes</p>
+              </div>
+              <i class="bi bi-heart-pulse promo-icon"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="trust-strip">
+  <div class="container">
+    <div class="row g-3 g-md-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="bi bi-cash-coin"></i><span>Pago contra entrega</span></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="bi bi-truck"></i><span>Envío a todo el país</span></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="bi bi-arrow-repeat"></i><span>Cambios sin costo</span></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="bi bi-patch-check"></i><span>Productos garantizados</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section id="categorias" class="section-pad">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Categorías</h2>
+    </div>
+    <div class="row g-3 g-lg-4">
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-cpu"></i></div>
+          <span>Tecnología</span>
+        </a>
+      </div>
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-tools"></i></div>
+          <span>Herramientas</span>
+        </a>
+      </div>
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-heart-pulse"></i></div>
+          <span>Bienestar</span>
+        </a>
+      </div>
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-house-gear"></i></div>
+          <span>Hogar</span>
+        </a>
+      </div>
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-droplet"></i></div>
+          <span>Jardín</span>
+        </a>
+      </div>
+      <div class="col-4 col-md-2">
+        <a href="#" class="cat-circle">
+          <div class="cat-circle-img"><i class="bi bi-ear"></i></div>
+          <span>Audífonos</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Best Sellers -->
+<section id="mas-vendidos" class="section-pad bg-alt">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="sec-kicker">LO MÁS POPULAR</span>
+        <h2>Productos más vendidos</h2>
+      </div>
+      <div class="sec-tabs">
+        <button class="sec-tab active" data-filter="all">Todos</button>
+        <button class="sec-tab" data-filter="tech">Tecnología</button>
+        <button class="sec-tab" data-filter="tools">Herramientas</button>
+        <button class="sec-tab" data-filter="health">Bienestar</button>
+      </div>
+    </div>
+
+    <div class="row g-4 product-grid">
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tools">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-best">MÁS VENDIDO</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/orilladora2/380/320" alt="Orilladora inalámbrica 20V" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Herramientas</span>
+            <h3>Orilladora Inalámbrica 20V</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><span>(128)</span></div>
+            <div class="price-row">
+              <span class="price">$249.900</span>
+              <span class="price-old">$329.900</span>
+              <span class="off-tag">-24%</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="health">
+        <div class="product-media">
+        </div>
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-sale">-20%</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/postura2/380/320" alt="Corrector de postura con sensor inteligente" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Bienestar</span>
+            <h3>Corrector de Postura con Sensor Inteligente</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><span>(87)</span></div>
+            <div class="price-row">
+              <span class="price">$89.900</span>
+              <span class="price-old">$112.900</span>
+              <span class="off-tag">-20%</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tools">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-new">NUEVO</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/minisierra2/380/320" alt="Minisierra eléctrica portátil" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Herramientas</span>
+            <h3>Minisierra Eléctrica Portátil</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>(45)</span></div>
+            <div class="price-row">
+              <span class="price">$156.900</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tools">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-sale">-15%</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/pintura2/380/320" alt="Pistola de pintura inalámbrica" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Herramientas</span>
+            <h3>Pistola de Pintura Inalámbrica</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i><span>(62)</span></div>
+            <div class="price-row">
+              <span class="price">$134.900</span>
+              <span class="price-old">$158.900</span>
+              <span class="off-tag">-15%</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="health">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-sale">-10%</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/postura-ajustable/380/320" alt="Corrector de postura ajustable" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Bienestar</span>
+            <h3>Corrector de Postura Ajustable</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><span>(53)</span></div>
+            <div class="price-row">
+              <span class="price">$64.900</span>
+              <span class="price-old">$72.900</span>
+              <span class="off-tag">-10%</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tools">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-best">TOP VENTA</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/pulverizador/380/320" alt="Pulverizador de agua a alta presión" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Jardín</span>
+            <h3>Pulverizador de Agua a Alta Presión</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><span>(38)</span></div>
+            <div class="price-row">
+              <span class="price">$45.900</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tech">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-sale">-18%</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/audifono2/380/320" alt="Audífono recargable BTE" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Tecnología</span>
+            <h3>Audífono BTE Recargable</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>(96)</span></div>
+            <div class="price-row">
+              <span class="price">$98.900</span>
+              <span class="price-old">$120.900</span>
+              <span class="off-tag">-18%</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 product-item" data-cat="tech">
+        <div class="product-card">
+          <div class="product-media">
+            <span class="ribbon ribbon-new">NUEVO</span>
+            <div class="product-quick-actions">
+              <button aria-label="Agregar a favoritos"><i class="bi bi-heart"></i></button>
+              <button aria-label="Vista rápida"><i class="bi bi-eye"></i></button>
+            </div>
+            <img src="https://picsum.photos/seed/gadget-extra/380/320" alt="Gadget de tecnología para el hogar" width="380" height="320" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Tecnología</span>
+            <h3>Mini Proyector Portátil LED</h3>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><span>(21)</span></div>
+            <div class="price-row">
+              <span class="price">$189.900</span>
+            </div>
+            <button class="btn-cart"><i class="bi bi-cart-plus"></i> Agregar</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="#" class="btn-view-all">Ver todos los productos <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Deal of the day -->
+<section id="especial" class="section-pad">
+  <div class="container">
+    <div class="deal-box">
+      <div class="deal-flash">
+        <i class="bi bi-lightning-charge-fill"></i> ESPECIAL DEL DÍA
+      </div>
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5 text-center">
+          <div class="deal-img-wrap">
+            <img src="https://picsum.photos/seed/audifono-especial/420/360" alt="Audífono BTE EN-T201A" width="420" height="360" loading="lazy">
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <h2>Audífono BTE EN-T201A</h2>
+          <p class="deal-copy">Recargable, con reducción de ruido y alta potencia. Aplicable a pérdida auditiva leve, moderada y moderada a severa.</p>
+
+          <div class="deal-price-row">
+            <span class="deal-price-now">$98.900</span>
+            <span class="deal-price-old">$149.900</span>
+            <span class="deal-save-badge">Ahorras 34%</span>
+          </div>
+
+          <div class="stock-bar-wrap">
+            <div class="stock-bar-label"><span>Vendido: 68%</span><span>Quedan pocas unidades</span></div>
+            <div class="stock-bar"><div class="stock-bar-fill"></div></div>
+          </div>
+
+          <div class="countdown" id="countdown">
+            <div class="cd-box"><span id="cd-h">00</span><small>Horas</small></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-box"><span id="cd-m">00</span><small>Min</small></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-box"><span id="cd-s">00</span><small>Seg</small></div>
+          </div>
+
+          <a href="#" class="btn-shop-now mt-4">Comprar ahora <i class="bi bi-cart-plus ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Value props -->
+<section class="section-pad-sm">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="value-card">
+          <i class="bi bi-award"></i>
+          <div><h3>Calidad garantizada</h3><p>Productos verificados antes de cada envío.</p></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="value-card">
+          <i class="bi bi-truck"></i>
+          <div><h3>Entrega rápida</h3><p>Despacho en menos de 48 horas.</p></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="value-card">
+          <i class="bi bi-chat-dots"></i>
+          <div><h3>Atención cercana</h3><p>Soporte real antes y después de tu compra.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Brands -->
+<section id="marcas" class="section-pad-sm bg-alt">
+  <div class="container">
+    <p class="brand-label">MARCAS CON LAS QUE TRABAJAMOS</p>
+    <div class="brand-row">
+      <span>TechPro</span><span>HomeFix</span><span>VoltEdge</span><span>CarePlus</span><span>GardenX</span><span>AudioMax</span>
+    </div>
+  </div>
+</section>
+
+<!-- Instagram -->
+<section class="section-pad">
+  <div class="container">
+    <div class="sec-head justify-content-center text-center">
+      <div>
+        <span class="sec-kicker">SÍGUENOS</span>
+        <h2>Síguenos en Instagram</h2>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta1/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta2/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta3/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta4/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta5/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+      <div class="col-6 col-md-2"><img src="https://picsum.photos/seed/insta6/240/240" class="insta-img" alt="Publicación de Instagram" width="240" height="240" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="container text-center">
+    <i class="bi bi-envelope-paper newsletter-icon"></i>
+    <h2>No te pierdas ninguna oferta</h2>
+    <p>Suscríbete y recibe descuentos exclusivos directo a tu correo.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Tu correo electrónico" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contacto" class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="logo-link mb-3" href="#">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+            <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+            <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+            <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+          </svg>
+          <span class="logo-text text-white">DE<span class="logo-accent">SOLUCIONES</span></span>
+        </a>
+        <p class="footer-about">Tienda especializada en tecnología, herramientas y bienestar, con envío a todo el país y pago contra entrega.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Tienda</h5>
+        <ul>
+          <li><a href="#categorias">Categorías</a></li>
+          <li><a href="#mas-vendidos">Más vendidos</a></li>
+          <li><a href="#ofertas">Ofertas</a></li>
+          <li><a href="#marcas">Marcas</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Ayuda</h5>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-4">
+        <h5>Contáctanos</h5>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i> Ciudad, País</li>
+          <li><i class="bi bi-telephone"></i> +00 000 000 0000</li>
+          <li><i class="bi bi-envelope"></i> contacto@de-soluciones.com</li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-bottom">
+      <p>© 2026 DE Soluciones. Todos los derechos reservados.</p>
+      <p>Diseño de muestra para revisión del cliente</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>
