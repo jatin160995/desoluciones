@@ -162,6 +162,16 @@
                 <input type="tel" class="form-control" id="customerPhone" name="customer_phone" placeholder="+504 0000-0000" required>
                 <div class="invalid-feedback">Ingresa un número de teléfono válido.</div>
               </div>
+              <div class="col-md-6">
+                <label class="form-label" for="customerWhatsapp">Número de WhatsApp</label>
+                <input type="tel" class="form-control" id="customerWhatsapp" name="whatsapp_number" placeholder="+504 0000-0000" required>
+                <div class="invalid-feedback">Ingresa tu número de WhatsApp.</div>
+                <p class="field-hint"><i class="bi bi-whatsapp"></i> Te contactaremos aquí para confirmar tu pedido.</p>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="customerAltPhone">Teléfono alternativo (opcional)</label>
+                <input type="tel" class="form-control" id="customerAltPhone" name="alternate_phone" placeholder="+504 0000-0000">
+              </div>
               <div class="col-12">
                 <label class="form-label" for="customerEmail">Correo electrónico</label>
                 <input type="email" class="form-control" id="customerEmail" name="customer_email" placeholder="tucorreo@ejemplo.com" required>
@@ -193,8 +203,9 @@
                 <div class="invalid-feedback">Ingresa tu dirección.</div>
               </div>
               <div class="col-12">
-                <label class="form-label" for="addressLine2">Referencia (opcional)</label>
-                <input type="text" class="form-control" id="addressLine2" name="line2" placeholder="Punto de referencia, color de casa, etc.">
+                <label class="form-label" for="addressLine2">Referencia de la dirección</label>
+                <input type="text" class="form-control" id="addressLine2" name="line2" placeholder="Punto de referencia, color de casa, portón, etc." required>
+                <div class="invalid-feedback">Agrega una referencia para facilitar la entrega.</div>
               </div>
               <div class="col-md-5">
                 <label class="form-label" for="addressCity">Ciudad</label>
@@ -256,6 +267,17 @@
                 </span>
                 <span class="shipping-method-cost">$300</span>
               </label>
+            </div>
+            <div class="row g-3 mt-1">
+              <div class="col-12">
+                <label class="form-label" for="preferredCourier">Empresa de envío preferida (opcional)</label>
+                <select class="form-select" id="preferredCourier" name="preferred_courier">
+                  <option value="">Sin preferencia (asignamos C807 Express)</option>
+                  <option value="c807">C807 Express</option>
+                  <option value="cargo_expreso">Cargo Expreso</option>
+                  <option value="forza_delivery">Forza Delivery</option>
+                </select>
+              </div>
             </div>
           </div>
 

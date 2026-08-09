@@ -168,6 +168,52 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   });
+  // Buy Now modal (producto.html)
+  const buyNowModal = document.getElementById('buyNowModal');
+  if (buyNowModal) {
+
+    buyNowModal.addEventListener('show.bs.modal', function () {
+      const qtyInput = document.querySelector('.qty-stepper .qty-input');
+      const qty = qtyInput ? qtyInput.value : '1';
+      const colorEl = document.querySelector('.variant-swatches .swatch.active');
+      const sizeEl = document.querySelector('.variant-sizes .size-btn.active');
+
+      const qtySummary = document.getElementById('buyNowQty');
+      const qtyHidden = document.getElementById('buyNowQtyInput');
+      if (qtySummary) qtySummary.textContent = qty;
+      if (qtyHidden) qtyHidden.value = qty;
+
+      const colorVal = colorEl ? colorEl.getAttribute('data-value') : '';
+      const sizeVal = sizeEl ? sizeEl.getAttribute('data-value') : '';
+      const variantSummary = document.getElementById('buyNowVariantSummary');
+      const colorHidden = document.getElementById('buyNowColorInput');
+      const sizeHidden = document.getElementById('buyNowSizeInput');
+      if (variantSummary) variantSummary.textContent = [colorVal, sizeVal].filter(Boolean).join(' · ');
+      if (colorHidden) colorHidden.value = colorVal;
+      if (sizeHidden) sizeHidden.value = sizeVal;
+    });
+
+    const buyNowForm = document.getElementById('buyNowForm');
+    if (buyNowForm) {
+      buyNowForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!buyNowForm.checkValidity()) {
+          buyNowForm.classList.add('was-validated');
+          const firstInvalid = buyNowForm.querySelector(':invalid');
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+        const submitBtn = document.getElementById('buyNowSubmitBtn');
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Procesando pedido...';
+        }
+        setTimeout(function () {
+          window.location.href = 'verificar-pedido.html';
+        }, 900);
+      });
+    }
+  }
 
   // ===== Cart Page (carrito.html) =====
   function formatCurrency(value) {
