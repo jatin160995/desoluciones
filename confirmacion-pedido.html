@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedido Confirmado | DE Soluciones</title>
+<meta name="description" content="Tu pedido ha sido confirmado. Gracias por comprar en DE Soluciones.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- Announcement Marquee -->
+<div class="announce-bar">
+  <div class="announce-track">
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky-top">
+  <div class="header-main">
+    <div class="container d-flex align-items-center gap-3 py-3">
+
+      <button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Abrir menú">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <a class="logo-link" href="index.html">
+        <svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-label="DE Soluciones logo">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+          <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+          <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+        </svg>
+        <span class="logo-text">DE<span class="logo-accent">SOLUCIONES</span></span>
+      </a>
+
+      <button class="cat-toggle d-none d-lg-flex" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+        <i class="bi bi-grid-fill"></i> Categorías
+      </button>
+
+      <form class="search-form flex-grow-1" role="search">
+        <input type="search" class="form-control" placeholder="Buscar orilladoras, audífonos, herramientas...">
+        <button type="submit"><i class="bi bi-search"></i></button>
+      </form>
+
+      <div class="header-actions d-none d-md-flex">
+        <a href="mi-cuenta.html" class="header-action-item">
+          <i class="bi bi-person"></i>
+          <span>Cuenta</span>
+        </a>
+        <a href="#" class="header-action-item">
+          <i class="bi bi-heart"></i>
+          <span>Favoritos</span>
+          <span class="mini-badge">2</span>
+        </a>
+        <a href="carrito.html" class="header-action-item cart-action">
+          <i class="bi bi-cart3"></i>
+          <span>Carrito</span>
+          <span class="mini-badge">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category nav strip -->
+  <nav class="cat-strip d-none d-lg-block">
+    <div class="container d-flex align-items-center gap-4">
+      <a href="index.html" class="cat-strip-link">Inicio</a>
+      <a href="catalogo.html" class="cat-strip-link">Categorías</a>
+      <a href="index.html#mas-vendidos" class="cat-strip-link">Más vendidos</a>
+      <a href="index.html#ofertas" class="cat-strip-link">Ofertas <span class="hot-dot"></span></a>
+      <a href="index.html#especial" class="cat-strip-link">Especial del día</a>
+      <a href="index.html#marcas" class="cat-strip-link">Marcas</a>
+      <a href="index.html#contacto" class="cat-strip-link">Contacto</a>
+      <div class="ms-auto small-note"><i class="bi bi-headset"></i> Soporte: +00 000 0000</div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Offcanvas Menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categorías</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-cat-list">
+      <li><a href="categoria.html"><i class="bi bi-cpu"></i> Tecnología</a></li>
+      <li><a href="categoria.html"><i class="bi bi-tools"></i> Herramientas</a></li>
+      <li><a href="categoria.html"><i class="bi bi-heart-pulse"></i> Bienestar</a></li>
+      <li><a href="categoria.html"><i class="bi bi-house-gear"></i> Hogar</a></li>
+      <li><a href="categoria.html"><i class="bi bi-droplet"></i> Jardín</a></li>
+      <li><a href="index.html#ofertas"><i class="bi bi-fire"></i> Ofertas</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb-bar">
+  <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb-trail">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="carrito.html">Carrito</a></li>
+        <li class="active" aria-current="page">Confirmación</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- Confirmación -->
+<section class="section-pad-sm">
+  <div class="container">
+
+    <div class="checkout-steps">
+      <div class="step-item completed">
+        <span class="step-circle"><i class="bi bi-check-lg"></i></span>
+        <span class="step-label">Carrito</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item completed">
+        <span class="step-circle"><i class="bi bi-check-lg"></i></span>
+        <span class="step-label">Datos y pago</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item completed">
+        <span class="step-circle"><i class="bi bi-check-lg"></i></span>
+        <span class="step-label">Verificación</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item completed">
+        <span class="step-circle"><i class="bi bi-check-lg"></i></span>
+        <span class="step-label">Confirmación</span>
+      </div>
+    </div>
+
+    <div class="confirmation-hero">
+      <div class="confirmation-icon"><i class="bi bi-check-lg"></i></div>
+      <h2>¡Gracias por tu compra!</h2>
+      <p class="confirmation-subtext">Tu pedido fue confirmado y ya lo estamos preparando.</p>
+      <div class="confirmation-order-number">
+        Pedido <strong id="orderNumber">#DE-00842</strong>
+      </div>
+
+      <div class="confirmation-actions">
+        <a href="https://wa.me/50400000000" target="_blank" rel="noopener" class="btn-whatsapp">
+          <i class="bi bi-whatsapp"></i> Escríbenos por WhatsApp
+        </a>
+        <a href="catalogo.html" class="btn-outline-navy">
+          <i class="bi bi-bag"></i> Seguir comprando
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4 confirmation-details">
+
+      <!-- Delivery recap -->
+      <div class="col-lg-7">
+        <div class="delivery-recap">
+          <h4><i class="bi bi-truck"></i> Datos de entrega</h4>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">Nombre</span>
+            <span id="recapName">María Fernández</span>
+          </div>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">WhatsApp</span>
+            <span id="recapWhatsapp">+504 9999-0000</span>
+          </div>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">Dirección</span>
+            <span id="recapAddress">Col. Las Uvas, calle principal, casa color celeste, portón negro</span>
+          </div>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">Ciudad / Departamento</span>
+            <span id="recapCity">Tegucigalpa, Francisco Morazán</span>
+          </div>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">Empresa de envío</span>
+            <span id="recapCourier">C807 Express</span>
+          </div>
+          <div class="delivery-recap-row">
+            <span class="delivery-recap-label">Método de pago</span>
+            <span id="recapPayment">Contra entrega (efectivo)</span>
+          </div>
+          <p class="delivery-recap-note"><i class="bi bi-info-circle"></i> Un asesor te llamará o escribirá por WhatsApp para confirmar la entrega.</p>
+        </div>
+      </div>
+
+      <!-- Order summary -->
+      <div class="col-lg-5">
+        <div class="checkout-summary">
+          <h4>Resumen del pedido</h4>
+
+          <div class="checkout-summary-items">
+            <div class="summary-mini-item">
+              <img src="https://picsum.photos/seed/taladro20v-1/80/80" alt="Taladro Percutor Inalámbrico 20V">
+              <div class="summary-mini-info">
+                <p>Taladro Percutor Inalámbrico 20V</p>
+                <span>Cantidad: 1</span>
+              </div>
+              <span class="summary-mini-price">$189.900</span>
+            </div>
+          </div>
+
+          <hr>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$189.900</span>
+          </div>
+          <div class="summary-row">
+            <span>Envío</span>
+            <span>$150</span>
+          </div>
+          <hr>
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <span>$190.050</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contacto" class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="logo-link mb-3" href="index.html">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+            <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+            <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+            <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+          </svg>
+          <span class="logo-text text-white">DE<span class="logo-accent">SOLUCIONES</span></span>
+        </a>
+        <p class="footer-about">Tienda especializada en tecnología, herramientas y bienestar, con envío a todo el país y pago contra entrega.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Tienda</h5>
+        <ul>
+          <li><a href="catalogo.html">Categorías</a></li>
+          <li><a href="index.html#mas-vendidos">Más vendidos</a></li>
+          <li><a href="index.html#ofertas">Ofertas</a></li>
+          <li><a href="index.html#marcas">Marcas</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Ayuda</h5>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-4">
+        <h5>Contáctanos</h5>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i> Ciudad, País</li>
+          <li><i class="bi bi-telephone"></i> +00 000 000 0000</li>
+          <li><i class="bi bi-envelope"></i> contacto@de-soluciones.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-couriers">
+      <p class="footer-couriers-title">Enviamos con</p>
+      <div class="footer-courier-list">
+        <span class="footer-courier-chip"><img src="https://placehold.co/140x40/ffffff/141b2d?text=C807+EXPRESS&font=montserrat" alt="C807 Express"></span>
+        <span class="footer-courier-chip"><img src="https://placehold.co/140x40/ffffff/141b2d?text=Cargo+Expreso&font=montserrat" alt="Cargo Expreso"></span>
+        <span class="footer-courier-chip"><img src="https://placehold.co/140x40/ffffff/141b2d?text=Forza+Delivery&font=montserrat" alt="Forza Delivery"></span>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-bottom">
+      <p>© 2026 DE Soluciones. Todos los derechos reservados.</p>
+      <p>Diseño de muestra para revisión del cliente</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>

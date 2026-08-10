@@ -360,3 +360,83 @@ document.addEventListener('DOMContentLoaded', function () {
       }, 900);
     });
   }
+
+  // OTP verification page (verificar-pedido.html)
+  const otpForm = document.getElementById('otpForm');
+  if (otpForm) {
+    const otpInputs = Array.from(otpForm.querySelectorAll('.otp-input'));
+    const otpError = document.getElementById('otpError');
+    const otpTimerWrap = document.getElementById('otpTimerWrap');
+    const otpTimerEl = document.getElementById('otpTimer');
+    const otpResendLink = document.getElementById('otpResendLink');
+    const otpSubmitBtn = document.getElementById('otpSubmitBtn');
+
+    otpInputs.forEach(function (input, index) {
+      input.addEventListener('input', function () {
+        input.value = input.value.replace(/[^0-9]/g, '').slice(0, 1);
+        input.classList.remove('otp-invalid');
+        if (otpError) otpError.classList.remove('show');
+        if (input.value && index < otpInputs.length - 1) {
+          otpInputs[index + 1].focus();
+        }
+      });
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Backspace' && !input.value && index > 0) {
+          otpInputs[index - 1].focus();
+        }
+      });
+      input.addEventListener('paste', function (e) {
+        e.preventDefault();
+        const digits = (e.clipboardData.getData('text') || '').replace(/[^0-9]/g, '').split('');
+        otpInputs.forEach(function (el, i) { el.value = digits[i] || ''; });
+        const nextEmpty = otpInputs.findIndex(function (el) { return !el.value; });
+        (nextEmpty === -1 ? otpInputs[otpInputs.length - 1] : otpInputs[nextEmpty]).focus();
+      });
+    });
+
+    // Resend countdown
+    let secondsLeft = 60;
+    const countdownInterval = setInterval(function () {
+      secondsLeft -= 1;
+      if (otpTimerEl) otpTimerEl.textContent = secondsLeft;
+      if (secondsLeft <= 0) {
+        clearInterval(countdownInterval);
+        if (otpTimerWrap) otpTimerWrap.style.display = 'none';
+        if (otpResendLink) {
+          otpResendLink.style.display = 'inline';
+          otpResendLink.classList.remove('disabled');
+        }
+      }
+    }, 1000);
+
+    if (otpResendLink) {
+      otpResendLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (otpResendLink.classList.contains('disabled')) return;
+        otpResendLink.style.display = 'none';
+        otpResendLink.classList.add('disabled');
+        if (otpTimerWrap) otpTimerWrap.style.display = 'inline';
+        secondsLeft = 60;
+        if (otpTimerEl) otpTimerEl.textContent = secondsLeft;
+      });
+    }
+
+    otpForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const code = otpInputs.map(function (el) { return el.value; }).join('');
+      if (code.length < 6) {
+        otpInputs.forEach(function (el) {
+          if (!el.value) el.classList.add('otp-invalid');
+        });
+        if (otpError) otpError.classList.add('show');
+        return;
+      }
+      if (otpSubmitBtn) {
+        otpSubmitBtn.disabled = true;
+        otpSubmitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Verificando...';
+      }
+      setTimeout(function () {
+        window.location.href = 'confirmacion-pedido.html';
+      }, 900);
+    });
+  }
