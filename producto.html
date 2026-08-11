@@ -580,13 +580,26 @@
               <div class="invalid-feedback">Selecciona tu departamento.</div>
             </div>
             <div class="col-12">
-              <label class="form-label" for="bnCourier">Empresa de envío preferida (opcional)</label>
-              <select class="form-select" id="bnCourier" name="preferred_courier">
-                <option value="">Sin preferencia (asignamos C807 Express)</option>
-                <option value="c807">C807 Express</option>
-                <option value="cargo_expreso">Cargo Expreso</option>
-                <option value="forza_delivery">Forza Delivery</option>
-              </select>
+              <label class="form-label">Empresa de envío preferida (opcional)</label>
+              <div class="courier-method-cards">
+                <label class="courier-method-card selected">
+                  <input type="radio" name="preferred_courier" value="" checked>
+                  <span class="courier-method-none"><i class="bi bi-shuffle"></i></span>
+                  <span class="courier-method-name">Sin preferencia</span>
+                </label>
+                <label class="courier-method-card">
+                  <input type="radio" name="preferred_courier" value="c807">
+                  <img src="img/c807.png" alt="C807 Express">
+                </label>
+                <label class="courier-method-card">
+                  <input type="radio" name="preferred_courier" value="cargo_expreso">
+                  <img src="img/caex.png" alt="Cargo Expreso">
+                </label>
+                <label class="courier-method-card">
+                  <input type="radio" name="preferred_courier" value="forza_delivery">
+                  <img src="img/forza.png" alt="Forza Delivery">
+                </label>
+              </div>
             </div>
           </div>
 

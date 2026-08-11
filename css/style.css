@@ -1322,3 +1322,35 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .account-profile-form { background-color: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.5rem; }
 .account-save-btn { width: auto; margin-top: 1.25rem; padding-inline: 1.75rem; }
 .header-action-item.active { color: var(--gold-dark); }
+
+/* Legal pages (terminos.html, privacidad.html) */
+.legal-toc { position: sticky; top: 6.5rem; background-color: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.25rem; }
+.legal-toc-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 0.75rem; }
+.legal-toc-link { display: block; font-size: 0.85rem; color: var(--text-muted); padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+.legal-toc-link:last-child { border-bottom: none; }
+.legal-toc-link:hover { color: var(--navy); }
+
+.legal-content { background-color: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 2rem clamp(1.25rem, 3vw, 2.5rem); }
+.legal-content h1 { font-size: 1.6rem; margin-bottom: 0.4rem; }
+.legal-updated-date { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+.legal-content h3 { font-size: 1.05rem; margin-top: 2rem; margin-bottom: 0.6rem; scroll-margin-top: 6rem; }
+.legal-content p { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 0.9rem; }
+.legal-content ul { margin-bottom: 0.9rem; padding-left: 1.2rem; }
+.legal-content li { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 0.4rem; }
+.legal-content strong { color: var(--text); }
+.legal-content a { color: var(--navy); font-weight: 600; text-decoration: underline; }
+.legal-placeholder-note { margin-top: 2rem; font-size: 0.8rem; color: var(--text-muted); background-color: var(--surface-alt); border-radius: var(--radius-sm); padding: 0.75rem 1rem; }
+
+/* Courier logo picker (checkout.html + buy-now modal) */
+.courier-method-cards { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.courier-method-card {
+  display: flex; align-items: center; gap: 0.55rem;
+  background-color: var(--navy); border: 2px solid transparent; border-radius: var(--radius-sm);
+  padding: 0.65rem 1.1rem; cursor: pointer; transition: all 0.15s ease; position: relative;
+}
+.courier-method-card input { position: absolute; opacity: 0; pointer-events: none; }
+.courier-method-card img { height: 22px; width: auto; display: block; }
+.courier-method-card:hover { border-color: var(--gold-dark); }
+.courier-method-card.selected { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(255,192,46,0.18); }
+.courier-method-none { display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1rem; }
+.courier-method-name { color: #fff; font-size: 0.82rem; font-weight: 600; }

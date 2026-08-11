@@ -440,3 +440,16 @@ document.addEventListener('DOMContentLoaded', function () {
       }, 900);
     });
   }
+
+  // Courier logo picker (checkout.html + buy-now modal on producto.html)
+  document.querySelectorAll('.courier-method-cards').forEach(function (group) {
+    const courierCards = group.querySelectorAll('.courier-method-card');
+    courierCards.forEach(function (card) {
+      const radio = card.querySelector('input[type="radio"]');
+      card.addEventListener('click', function () {
+        courierCards.forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        radio.checked = true;
+      });
+    });
+  });
