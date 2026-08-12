@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros | DE Soluciones</title>
+<meta name="description" content="Conoce la historia, misión y valores de DE Soluciones: tecnología, herramientas y bienestar con pago contra entrega en toda Honduras.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- Announcement Marquee -->
+<div class="announce-bar">
+  <div class="announce-track">
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+    <span><i class="bi bi-truck"></i> ENVÍO A TODO EL PAÍS</span>
+    <span><i class="bi bi-cash-coin"></i> PAGO CONTRA ENTREGA</span>
+    <span><i class="bi bi-lightning-charge-fill"></i> OFERTAS TODOS LOS DÍAS</span>
+    <span><i class="bi bi-shield-check"></i> COMPRA 100% SEGURA</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky-top">
+  <div class="header-main">
+    <div class="container d-flex align-items-center gap-3 py-3">
+
+      <button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Abrir menú">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <a class="logo-link" href="index.html">
+        <svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-label="DE Soluciones logo">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+          <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+          <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+        </svg>
+        <span class="logo-text">DE<span class="logo-accent">SOLUCIONES</span></span>
+      </a>
+
+      <button class="cat-toggle d-none d-lg-flex" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+        <i class="bi bi-grid-fill"></i> Categorías
+      </button>
+
+      <form class="search-form flex-grow-1" role="search">
+        <input type="search" class="form-control" placeholder="Buscar orilladoras, audífonos, herramientas...">
+        <button type="submit"><i class="bi bi-search"></i></button>
+      </form>
+
+      <div class="header-actions d-none d-md-flex">
+        <a href="mi-cuenta.html" class="header-action-item">
+          <i class="bi bi-person"></i>
+          <span>Cuenta</span>
+        </a>
+        <a href="#" class="header-action-item">
+          <i class="bi bi-heart"></i>
+          <span>Favoritos</span>
+          <span class="mini-badge">2</span>
+        </a>
+        <a href="carrito.html" class="header-action-item cart-action">
+          <i class="bi bi-cart3"></i>
+          <span>Carrito</span>
+          <span class="mini-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category nav strip -->
+  <nav class="cat-strip d-none d-lg-block">
+    <div class="container d-flex align-items-center gap-4">
+      <a href="index.html" class="cat-strip-link">Inicio</a>
+      <a href="catalogo.html" class="cat-strip-link">Categorías</a>
+      <a href="index.html#mas-vendidos" class="cat-strip-link">Más vendidos</a>
+      <a href="index.html#ofertas" class="cat-strip-link">Ofertas <span class="hot-dot"></span></a>
+      <a href="index.html#especial" class="cat-strip-link">Especial del día</a>
+      <a href="index.html#marcas" class="cat-strip-link">Marcas</a>
+      <a href="contacto.html" class="cat-strip-link">Contacto</a>
+      <div class="ms-auto small-note"><i class="bi bi-headset"></i> Soporte: +00 000 0000</div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Offcanvas Menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Categorías</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-cat-list">
+      <li><a href="categoria.html"><i class="bi bi-cpu"></i> Tecnología</a></li>
+      <li><a href="categoria.html"><i class="bi bi-tools"></i> Herramientas</a></li>
+      <li><a href="categoria.html"><i class="bi bi-heart-pulse"></i> Bienestar</a></li>
+      <li><a href="categoria.html"><i class="bi bi-house-gear"></i> Hogar</a></li>
+      <li><a href="categoria.html"><i class="bi bi-droplet"></i> Jardín</a></li>
+      <li><a href="index.html#ofertas"><i class="bi bi-fire"></i> Ofertas</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb-bar">
+  <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb-trail">
+        <li><a href="index.html">Inicio</a></li>
+        <li class="active" aria-current="page">Nosotros</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- About Hero -->
+<section class="section-pad-sm">
+  <div class="container">
+    <div class="row g-4 align-items-center about-hero">
+      <div class="col-lg-6">
+        <span class="about-eyebrow">SOBRE NOSOTROS</span>
+        <h1>Conectamos tecnología, herramientas y bienestar con cada hogar hondureño</h1>
+        <p>En DE Soluciones creemos que comprar en línea debería ser simple, seguro y accesible para todos: sin necesidad de tarjeta, sin letras pequeñas y con soporte real antes, durante y después de tu compra.</p>
+        <div class="about-hero-actions">
+          <a href="catalogo.html" class="btn-shop-now">Ver catálogo <i class="bi bi-arrow-right"></i></a>
+          <a href="https://wa.me/50400000000" target="_blank" rel="noopener" class="btn-outline-navy">
+            <i class="bi bi-whatsapp"></i> Escríbenos
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://picsum.photos/seed/desol-nosotros/560/440" alt="Equipo de DE Soluciones preparando pedidos" class="about-hero-img" width="560" height="440" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="about-stats-strip">
+  <div class="container">
+    <div class="row g-3 g-md-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="about-stat">
+          <span class="about-stat-num">+5,000</span>
+          <span class="about-stat-label">Pedidos entregados</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="about-stat">
+          <span class="about-stat-num">18</span>
+          <span class="about-stat-label">Departamentos con cobertura</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="about-stat">
+          <span class="about-stat-num">4.7/5</span>
+          <span class="about-stat-label">Calificación promedio</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="about-stat">
+          <span class="about-stat-num">48h</span>
+          <span class="about-stat-label">Despacho promedio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Story -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5 align-items-center about-story">
+      <div class="col-lg-6 order-lg-2">
+        <span class="sec-kicker">NUESTRA HISTORIA</span>
+        <h2>De una idea sencilla a la tienda de confianza de miles de familias</h2>
+        <p>DE Soluciones nació de una necesidad muy concreta: muchas familias hondureñas querían acceder a productos de tecnología, herramientas y bienestar de calidad, pero sin depender de tarjetas de crédito ni de compras complicadas en el extranjero.</p>
+        <p>Empezamos con un catálogo pequeño y un compromiso grande: entregar lo prometido, a tiempo, y con la opción de pagar en efectivo al recibir. Hoy seguimos con esa misma filosofía, creciendo producto por producto y pedido por pedido.</p>
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <img src="https://picsum.photos/seed/desol-historia/560/420" alt="Preparación de pedidos en bodega de DE Soluciones" class="about-story-img" width="560" height="420" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="section-pad-sm bg-alt">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="about-mv-card">
+          <i class="bi bi-bullseye"></i>
+          <h3>Misión</h3>
+          <p>Ofrecer productos de tecnología, herramientas y bienestar a precios justos, con un proceso de compra sencillo y pago contra entrega, para que más personas en Honduras puedan acceder a ellos sin barreras.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="about-mv-card">
+          <i class="bi bi-binoculars"></i>
+          <h3>Visión</h3>
+          <p>Ser la tienda en línea de referencia en Honduras para productos de tecnología y hogar, reconocida por su confiabilidad, su atención cercana y la calidad de cada entrega.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section-pad">
+  <div class="container">
+    <div class="sec-head justify-content-center text-center">
+      <div>
+        <span class="sec-kicker">LO QUE NOS DEFINE</span>
+        <h2>Nuestros valores</h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="value-card">
+          <i class="bi bi-shield-check"></i>
+          <div><h3>Confianza</h3><p>Cumplimos lo que prometemos, pedido tras pedido.</p></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="value-card">
+          <i class="bi bi-people"></i>
+          <div><h3>Cercanía</h3><p>Atención real por WhatsApp, no respuestas automáticas.</p></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="value-card">
+          <i class="bi bi-award"></i>
+          <div><h3>Calidad</h3><p>Verificamos cada producto antes de que salga de bodega.</p></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="value-card">
+          <i class="bi bi-graph-up-arrow"></i>
+          <div><h3>Compromiso</h3><p>Mejoramos con cada pedido y cada comentario de nuestros clientes.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="section-pad-sm bg-alt">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <span class="sec-kicker">¿POR QUÉ ELEGIRNOS?</span>
+        <h2>Comprar en línea, sin complicaciones</h2>
+        <ul class="feature-list">
+          <li><i class="bi bi-check2"></i> Pago contra entrega, sin tarjeta ni adelantos</li>
+          <li><i class="bi bi-check2"></i> Envío a los 18 departamentos de Honduras</li>
+          <li><i class="bi bi-check2"></i> Verificación de cada pedido antes de despachar</li>
+          <li><i class="bi bi-check2"></i> Soporte real por WhatsApp, no bots</li>
+          <li><i class="bi bi-check2"></i> Cambios sin costo hasta 15 días</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://picsum.photos/seed/desol-porque/560/420" alt="Repartidor entregando un pedido de DE Soluciones" class="about-why-img" width="560" height="420" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section-pad">
+  <div class="container">
+    <div class="about-cta-banner">
+      <h2>¿Listo para encontrar lo que necesitas?</h2>
+      <p>Explora tecnología, herramientas y bienestar con pago contra entrega en toda Honduras.</p>
+      <div class="about-cta-actions">
+        <a href="catalogo.html" class="btn-shop-now">Ver catálogo <i class="bi bi-arrow-right"></i></a>
+        <a href="contacto.html" class="about-cta-link">Contáctanos <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contacto" class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="logo-link mb-3" href="index.html">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+            <rect x="1" y="1" width="46" height="46" rx="12" fill="#FFC02E"/>
+            <path d="M13 33V15h9c5.5 0 9 3.6 9 9s-3.5 9-9 9h-9Z" stroke="#141B2D" stroke-width="3" fill="none" stroke-linejoin="round"/>
+            <circle cx="35" cy="13" r="3.4" fill="#141B2D"/>
+          </svg>
+          <span class="logo-text text-white">DE<span class="logo-accent">SOLUCIONES</span></span>
+        </a>
+        <p class="footer-about">Tienda especializada en tecnología, herramientas y bienestar, con envío a todo el país y pago contra entrega.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Tienda</h5>
+        <ul>
+          <li><a href="catalogo.html">Categorías</a></li>
+          <li><a href="index.html#mas-vendidos">Más vendidos</a></li>
+          <li><a href="index.html#ofertas">Ofertas</a></li>
+          <li><a href="index.html#marcas">Marcas</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h5>Ayuda</h5>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="terminos.html">Términos y condiciones</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-4">
+        <h5>Contáctanos</h5>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i> Ciudad, País</li>
+          <li><i class="bi bi-telephone"></i> +00 000 000 0000</li>
+          <li><i class="bi bi-envelope"></i> contacto@de-soluciones.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-couriers">
+      <p class="footer-couriers-title">Enviamos con</p>
+      <div class="footer-courier-list">
+        <span class="footer-courier-chip"><img src="img/c807.png" alt="C807 Express"></span>
+        <span class="footer-courier-chip"><img src="img/caex.png" alt="Cargo Expreso"></span>
+        <span class="footer-courier-chip"><img src="img/forza.png" alt="Forza Delivery"></span>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-bottom">
+      <p>© 2026 DE Soluciones. Todos los derechos reservados.</p>
+      <p>Diseño de muestra para revisión del cliente</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>

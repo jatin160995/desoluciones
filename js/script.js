@@ -453,3 +453,215 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   });
+
+  // Password show/hide toggle (login.html, registro.html)
+  document.querySelectorAll('.password-toggle-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const targetId = btn.getAttribute('data-target');
+      const input = document.getElementById(targetId);
+      if (!input) return;
+      const icon = btn.querySelector('i');
+      if (input.type === 'password') {
+        input.type = 'text';
+        if (icon) { icon.classList.remove('bi-eye'); icon.classList.add('bi-eye-slash'); }
+        btn.setAttribute('aria-label', 'Ocultar contraseña');
+      } else {
+        input.type = 'password';
+        if (icon) { icon.classList.remove('bi-eye-slash'); icon.classList.add('bi-eye'); }
+        btn.setAttribute('aria-label', 'Mostrar contraseña');
+      }
+    });
+  });
+
+  // Login form (login.html)
+  const loginForm = document.getElementById('loginForm');
+  if (loginForm) {
+    loginForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!loginForm.checkValidity()) {
+        loginForm.classList.add('was-validated');
+        const firstInvalid = loginForm.querySelector(':invalid');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+      const submitBtn = loginForm.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Ingresando...';
+      }
+      setTimeout(function () {
+        window.location.href = 'mi-cuenta.html';
+      }, 900);
+    });
+  }
+
+  // Register form (registro.html)
+  const registerForm = document.getElementById('registerForm');
+  if (registerForm) {
+    const regPassword = document.getElementById('registerPassword');
+    const regPasswordConfirm = document.getElementById('registerPasswordConfirm');
+
+    function checkPasswordsMatch() {
+      if (!regPassword || !regPasswordConfirm) return;
+      if (regPasswordConfirm.value && regPasswordConfirm.value !== regPassword.value) {
+        regPasswordConfirm.setCustomValidity('mismatch');
+      } else {
+        regPasswordConfirm.setCustomValidity('');
+      }
+    }
+    if (regPassword) regPassword.addEventListener('input', checkPasswordsMatch);
+    if (regPasswordConfirm) regPasswordConfirm.addEventListener('input', checkPasswordsMatch);
+
+    registerForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      checkPasswordsMatch();
+      if (!registerForm.checkValidity()) {
+        registerForm.classList.add('was-validated');
+        const firstInvalid = registerForm.querySelector(':invalid');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+      const submitBtn = registerForm.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Creando cuenta...';
+      }
+      setTimeout(function () {
+        window.location.href = 'mi-cuenta.html';
+      }, 900);
+    });
+  }
+
+  // Contact form (contacto.html)
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!contactForm.checkValidity()) {
+      contactForm.classList.add('was-validated');
+      const firstInvalid = contactForm.querySelector(':invalid');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+    const submitBtn = document.getElementById('contactSubmitBtn');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Enviando...';
+    }
+    setTimeout(function () {
+      contactForm.style.display = 'none';
+      const successMsg = document.getElementById('contactSuccessMsg');
+      if (successMsg) successMsg.style.display = '';
+    }, 900);
+  });
+}
+
+// Global header search (redirects every page's search box to buscar.html)
+document.querySelectorAll('.search-form').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const input = form.querySelector('input[type="search"]');
+    const query = input ? input.value.trim() : '';
+    window.location.href = 'buscar.html' + (query ? ('?q=' + encodeURIComponent(query)) : '');
+  });
+});
+
+// Search results page (buscar.html)
+const searchResultsRoot = document.getElementById('searchResultsRoot');
+if (searchResultsRoot) {
+  const params = new URLSearchParams(window.location.search);
+  const query = (params.get('q') || '').trim();
+
+  const headerSearchInput = document.querySelector('.search-form input[type="search"]');
+  if (headerSearchInput && query) headerSearchInput.value = query;
+
+  document.querySelectorAll('.search-query-text').forEach(function (el) {
+    el.textContent = query;
+  });
+
+  const searchResultsContent = document.getElementById('searchResultsContent');
+  const searchEmptyState = document.getElementById('searchEmptyState');
+  const searchNoQueryState = document.getElementById('searchNoQueryState');
+
+  // Demo-only matching: an empty query shows the "start searching" prompt,
+  // and the magic term "xyz123" demonstrates the no-results state until
+  // real search logic exists on the backend.
+  if (!query) {
+    if (searchResultsContent) searchResultsContent.style.display = 'none';
+    if (searchEmptyState) searchEmptyState.style.display = 'none';
+    if (searchNoQueryState) searchNoQueryState.style.display = '';
+  } else if (query.toLowerCase() === 'xyz123') {
+    if (searchResultsContent) searchResultsContent.style.display = 'none';
+    if (searchNoQueryState) searchNoQueryState.style.display = 'none';
+    if (searchEmptyState) searchEmptyState.style.display = '';
+  } else {
+    if (searchResultsContent) searchResultsContent.style.display = '';
+    if (searchEmptyState) searchEmptyState.style.display = 'none';
+    if (searchNoQueryState) searchNoQueryState.style.display = 'none';
+  }
+}
+
+// Password recovery page (recuperar-password.html)
+const recoverForm = document.getElementById('recoverForm');
+if (recoverForm) {
+  const recoverFormState = document.getElementById('recoverFormState');
+  const recoverSuccessState = document.getElementById('recoverSuccessState');
+  const recoverEmailTarget = document.getElementById('recoverEmailTarget');
+  const recoverTimerWrap = document.getElementById('recoverTimerWrap');
+  const recoverTimerEl = document.getElementById('recoverTimer');
+  const recoverResendLink = document.getElementById('recoverResendLink');
+  let recoverCountdownInterval = null;
+
+  function startRecoverCountdown() {
+    let secondsLeft = 60;
+    if (recoverTimerEl) recoverTimerEl.textContent = secondsLeft;
+    if (recoverTimerWrap) recoverTimerWrap.style.display = 'inline';
+    if (recoverResendLink) {
+      recoverResendLink.style.display = 'none';
+      recoverResendLink.classList.add('disabled');
+    }
+    if (recoverCountdownInterval) clearInterval(recoverCountdownInterval);
+    recoverCountdownInterval = setInterval(function () {
+      secondsLeft -= 1;
+      if (recoverTimerEl) recoverTimerEl.textContent = secondsLeft;
+      if (secondsLeft <= 0) {
+        clearInterval(recoverCountdownInterval);
+        if (recoverTimerWrap) recoverTimerWrap.style.display = 'none';
+        if (recoverResendLink) {
+          recoverResendLink.style.display = 'inline';
+          recoverResendLink.classList.remove('disabled');
+        }
+      }
+    }, 1000);
+  }
+
+  recoverForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!recoverForm.checkValidity()) {
+      recoverForm.classList.add('was-validated');
+      const firstInvalid = recoverForm.querySelector(':invalid');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+    const submitBtn = document.getElementById('recoverSubmitBtn');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="bi bi-arrow-repeat spin"></i> Enviando...';
+    }
+    const emailInput = document.getElementById('recoverEmail');
+    setTimeout(function () {
+      if (recoverEmailTarget && emailInput) recoverEmailTarget.textContent = emailInput.value;
+      if (recoverFormState) recoverFormState.style.display = 'none';
+      if (recoverSuccessState) recoverSuccessState.style.display = '';
+      startRecoverCountdown();
+    }, 900);
+  });
+
+  if (recoverResendLink) {
+    recoverResendLink.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (recoverResendLink.classList.contains('disabled')) return;
+      startRecoverCountdown();
+    });
+  }
+}
